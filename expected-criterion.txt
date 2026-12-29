@@ -1,0 +1,11 @@
+k=2 v=5 t=1 : passes
+k=3 v=13 t=3 : passes
+k=5 v=41 t=10 : EXCLUDED (p = 5)
+k=6 v=61 t=15 : EXCLUDED (p = 3,5)
+k=8 v=113 t=28 : passes
+k=10 v=181 t=45 : passes
+k=13 v=313 t=78 : EXCLUDED (p = 13)
+k=15 v=421 t=105 : EXCLUDED (p = 5,7)
+k=18 v=613 t=153 : passes
+k=20 v=761 t=190 : EXCLUDED (p = 19)
+k=23 v=1013 t=253 : EXCLUDED (p = 11,23)
